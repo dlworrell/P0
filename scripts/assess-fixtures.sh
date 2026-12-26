@@ -49,6 +49,7 @@ for case in consistent:0 inconsistent:1; do
     echo "PASS $name"
   else
     echo "FAIL $name: the report differs from the retained one"
+    echo "  The AEMS revision may differ: see fixtures/project-zero/README.md"
     status=1
   fi
 done
