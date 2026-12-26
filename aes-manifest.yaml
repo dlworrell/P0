@@ -1,0 +1,44 @@
+manifest_version: 1.0.0
+schema_version: 1
+
+repository:
+  id: P0
+  name: P0
+  full_name: dlworrell/P0
+  owner: dlworrell
+  role: repository-remediation-and-readiness
+  ownership: project-owned
+  lifecycle: active
+  primary_branch: main
+  issue_tracker: https://github.com/dlworrell/P0/issues
+
+documentation:
+  authority: local
+  roots:
+    - README.md
+    - docs
+    - inventories
+    - adr
+
+governance:
+  authority_repository: dlworrell/Catylist
+  standards_repository: dlworrell/AES
+  managed_by: dlworrell/AEMS
+  dependency_direction:
+    upstream:
+      - dlworrell/Catylist
+      - dlworrell/AES
+      - dlworrell/AEMS
+    downstream:
+      - governed-repositories
+
+standards:
+  applicable:
+    - AES-002
+    - AES-003
+    - AES-DEV-001
+    - AES-SEC-001
+
+project_zero:
+  state: METADATA
+  accepted_deferrals: []
